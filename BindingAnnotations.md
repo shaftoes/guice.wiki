@@ -18,7 +18,7 @@ public @interface PayPal {}
 ```
 You don't need to understand all of these meta-annotations, but if you're curious:
   * `@BindingAnnotation` tells Guice that this is a binding annotation.  Guice will produce an error if multiple binding annotations ever apply to the same member.
-  * `@Target({FIELD, PARAMETER, METHOD})` is a courtesy to your users. It prevents `@PayPal` from being applied in unintended situations, or where it serves no purpose.
+  * `@Target({FIELD, PARAMETER, METHOD})` is a courtesy to your users. It prevents `@PayPal` from being applied inadvertently.
   * `@Retention(RUNTIME)` makes the annotation available at runtime.
 
 To depend on the annotated binding, apply the annotation to the injected parameter:
