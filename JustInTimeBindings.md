@@ -1,6 +1,6 @@
 _Bindings that are created automatically by Guice_
 ### Just-in-time Bindings
-When the injector needs an instance of a type, it needs a binding. The bindings in a modules are called *explicit bindings*, and the injector uses them whenever they're available. If a type is needed but there isn't an explicit binding, the injector will attempt to create a *Just-In-Time binding*. These are also known as JIT bindings and implicit bindings.
+When the injector needs an instance of a type, it needs a binding. The bindings in a module are called *explicit bindings*, and the injector uses them whenever they're available. If a type is needed but there isn't an explicit binding, the injector will attempt to create a *Just-In-Time binding*. These are also known as JIT bindings and implicit bindings.
 
 ### Eligible Constructors
 Guice can create bindings for concrete types by using the type's *injectable constructor*. This is either a non-private, no-arguments constructor, or a constructor with the `@Inject` annotation:
