@@ -1,5 +1,5 @@
 ### @Provides Methods
-When you need code to create an object, use an `@Provides` method. The method must be defined within a module, and it must have an `@Provides` annotation. The method's return type is the bound type. Whenever the injector needs an instance of that type, it will invoke the method. 
+When you need code to create an object, use a `@Provides` method. The method must be defined within a module, and it must have an `@Provides` annotation. The method's return type is the bound type. Whenever the injector needs an instance of that type, it will invoke the method. 
 ```java
 public class BillingModule extends AbstractModule {
   @Override
